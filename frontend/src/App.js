@@ -4,8 +4,9 @@ import { useAuthContext } from './hooks/useAuthContext'
 
 // pages & components
 import Home from './pages/Home'
-import Login from './pages/Login'
-import Signup from './pages/Signup'
+import Login from './components/Login.jsx'
+import Signup from './components/Signup.jsx'
+import NotFound from './components/NotFound.jsx'
 import Navbar from './components/Navbar'
 import Footer from './components/footer.js'
 import PetShopHome from './pages/petshophome.js'
@@ -167,6 +168,9 @@ function App() {
               <Route path="/salary/:id" element={<UpdateSalary/>} />
               
               <Route path="/adminlogin" element={<Adminlogin/>} />
+              
+              {/* 404 Route - must be last */}
+              <Route path="*" element={<NotFound />} />
           </Routes>
         </div>
 
